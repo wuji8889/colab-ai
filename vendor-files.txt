@@ -1,0 +1,18 @@
+工作台官方源码 v2.0.0，安装脚本从这里下载（只读文本，不改工作台）：
+https://raw.githubusercontent.com/nhovongoc0-max/trend-workbench/v2.0.0/work/chan-market/lib/
+
+chan.ts
+forecast.ts
+market-types.ts
+forecast-types.ts
+confluence.ts
+confluence-types.ts
+trade-plans.ts
+commodity-analysis.ts
+commodity-session.ts
+timeframe-context.ts
+market-regime.ts
+equity-calendar.ts
+equity-calendar-data.ts
+equity-four-hour.ts
+higher-from-primary.ts
